@@ -1,0 +1,261 @@
+4.1
+
+a) All programs can be written in terms of three types of control structures:
+sequence, selection, and iteration.
+
+
+b) The if…else statement is used to execute one action when a condition is true and another when that condition is false.
+
+
+c) Repeating a set of instructions a specific number of times is called counter-controlled iteration.
+
+
+d) When it’s not known in advance how many times a set of statements will be repeated, a(n) sentinel value can be used to terminate the iteration.
+
+
+e) The sequence structure is built into Java; by default, statements execute in the order they appear.
+
+f) Instance variables of types char, byte, short, int, long, float and double are all given the value 0 by default.
+
+g) If the increment operator is prefixed to a variable, first the variable is incremented by 1, then its new value is used in the expression.
+
+h) When the declaration int y = 5; is followed by the assignment y += 3.3; the value of y is 8.
+
+
+4.2
+
+a) True
+An algorithm is indeed a step-by-step procedure for solving a problem, specifying the actions to execute and the order of execution.
+
+b) False
+A set of statements contained within a pair of curly braces { } is called a block, not parentheses ( ). Parentheses are typically used for grouping expressions or parameters.
+
+c) False
+A statement that repeats an action while a condition remains true is a repetition (loop) statement, not a selection statement.
+A selection statement (like if or switch) chooses between alternative actions based on a condition.
+
+d) True
+A nested control statement is a control statement (like if, for, while, etc.) that appears inside the body of another control statement.
+
+e) True
+Java provides the compound assignment operators +=, -=, *=, /=, and %= to abbreviate assignment expressions.
+
+f) False
+Java’s primitive types (boolean, char, byte, short, int, long, float, double) are portable across all platforms that support Java—not just Windows. This is part of Java’s “write once, run anywhere” design.
+
+g) True
+Program control refers to specifying the order in which statements execute in a program.
+
+h) False
+The cast operator (double) creates a temporary double copy of its operand—not an integer copy. It converts the operand to type double.
+
+i) False
+Instance variables of type boolean are given the default value false, not true.
+
+j) True
+Pseudocode helps programmers plan and think through the logic of a program before writing it in a specific programming language.
+
+4.3
+X = x + 1;
+X+= 1;
+X++;
+++X;
+
+4.4
+
+a) Assign the sum of x and y to z, then increment x by 1 (in one statement):
+
+z = x++ + y;
+
+b) Test whether count is greater than 10. If it is, print the message:
+
+if (count > 10)
+    System.out.println("Count is greater than 10");
+
+c) Decrement x by 1, then subtract it from total and store the result back in total (in one statement):
+
+total -= --x;
+
+d) Calculate the remainder after q is divided by divisor, and assign the result to q (two different ways):
+
+q = q % divisor;
+q %= divisor;
+
+4.5
+
+a) Declare variable sum of type int and initialize it to 0:
+
+int sum = 0;
+
+b) Declare variable x of type int and initialize it to 1:
+
+int x = 1;
+
+c) Add variable x to variable sum, and assign the result to sum:
+
+sum = sum + x;
+
+d) Print "The sum is: " followed by the value of sum:
+
+System.out.println("The sum is: " + sum);
+
+4.10
+
+1. Similarities
+Feature	                  Explanation
+
+Conditional control	   Both if and while use a boolean condition to decide whether to execute a block of code.
+
+Block structure	Both    can execute a block of statements enclosed in { }.
+
+Decision-making	Both    statements allow the program to “choose” based on a condition.
+
+
+2.
+
+                                            Differences
+
+
+         ---------------------------------------------------------------------------------------
+        |                         |                           |                                 |  
+        |          Feature        |   if (single-selection)   |   while (iteration)             |  
+        |-------------------------|---------------------------|---------------------------------|                     
+        |                         | Executes a block of code  |Repeatedly executes a block      |  
+        |      Purpose            | at most once if the       |of code as long as the           |  
+        |                         | condition is true         |condition is true.               |  
+        |-------------------------|---------------------------|---------------------------------| 
+        |                         |                           |                                 |  
+        |   Execution frequency   |   Zero or one time.       |     Zero or one times           |  
+        |                         |                           |                                 |          
+        |-------------------------|---------------------------|---------------------------------|                                                                                                 
+        |                         |                           |                                 |  
+        |    Looping              |   No looping behavior.    |  Looping behavior (repeats      |  
+        |                         |                           |  until condition is false).     |  
+        |-------------------------|---------------------------|---------------------------------|                
+        |                         |                           |                                 |  
+        |  Termination            | Ends immediately after    | Ends only when the condition    |  
+        |                         | execution the block       | becomes false (requires some    |  
+        |                         | (or skipping it).         | change to variables in the loop)| 
+        |----------------------------------------------------------------------------------------                               
+
+
+4.11
+when a java program divides one integer by another integer,java performs integer,java performs integer division.
+
+what happens?
+if both numbers are int(or other whole-number types like long),java
+divdes the numbers
+removes (truncates) the fractional part
+keeps only the whole number
+java does not round-it simply cuts off the decimal part.
+
+what happens to fractional part?
+the fraction (decimal) part is discarded (truncated).
+
+How can you avoid this ?
+to keep the decimal part,you must use floating-point numbers(double or float).
+you can do it in two ways :
+1.make one number a double
+2.cast one integer to double
+
+4.12
+Control statements (like if, if-else, switch, loops, etc.) can be combined in two main ways:
+
+1.Nesting of Control Statements
+
+This means placing one control statement inside another.
+
+An if inside another if
+
+A loop inside another loop
+
+An if inside a loop, etc
+
+2.Chaining (Sequential or Ladder Form)
+
+This means placing control statements one after another, often to handle multiple conditions.
+
+Common forms:
+
+if – else if – else ladder
+
+Multiple case options in a switch
+
+4.13
+Repetition for Obtaining Input Until the User Stops
+Appropriate type: Indefinite repetition (also called a sentinel-controlled loop or condition-controlled loop).
+
+Because you do not know in advance how many inputs the user will enter. The loop continues until the user signals they are finished (for example, by typing "done" or entering a special value like -1).
+
+How it can be performed:
+
+Use a while loop or do-while loop.
+
+Ask for input.
+
+Continue looping until the sentinel value is entered.
+4.14
+
+x = y++; (Post-increment)
+++y means:
+Increase y first, then use the new value.
+
+ x = ++y; (Pre-increment)
+
+++y means:
+ Increase y first, then use the new value.
+
+Answer          value of x      value of y
+x = y++;         3                   4
+x = ++y;         4                   4
+
+4.15a
+
+Errors Identified
+
+1. Semicolon after the if condition
+The semicolon ends the if statement immediately, so the else has nothing to attach to.
+
+2.  Missing opening quotation mark
+    The closing quotation mark is misplaced. The string is not properly enclosed
+3.Recommended) Use braces {}
+Although not strictly required for single statements, braces are good practice and prevent logical errors.
+
+
+corect code
+Removed the extra semicolon after if
+
+Corrected the quotation marks
+
+Added braces for clarity and proper structure
+
+b.
+
+Errors
+
+.== used instead of = in variable initialization.
+
+.total ++x; is invalid syntax.
+
+.x is never properly incremented inside the loop (in correct form).
+
+
+correct
+.Variables are initialized correctly.
+
+.total += x; adds x to total.
+
+.x++ properly increments the loop variable.
+
+
+
+
+
+
+
+
+
+
+
+
+
